@@ -490,7 +490,7 @@
     <div class="taskbar">
         <div class="taskbar-center" id="taskbar-center">
             <div class="tb-icon-btn" id="start-btn" onclick="toggleStart()" title="Start">
-                <svg class="win-logo-svg" viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg">
+                <svg class="win-logo-svg" viewBox="0 0 88 88" xmlns="://www.w3.org/2000/svg">
                     <rect x="0" y="0" width="40" height="40" fill="#00adef"/><rect x="48" y="0" width="40" height="40" fill="#00adef"/>
                     <rect x="0" y="48" width="40" height="40" fill="#00adef"/><rect x="48" y="48" width="40" height="40" fill="#00adef"/>
                 </svg>
@@ -545,14 +545,14 @@
     /* =========================================================
        SHUTDOWN LOGIC
     ========================================================= */
-    // Paste the destination URL between the quotes below (e.g. "https://your-game-site.com/level2")
-    const SHUTDOWN_REDIRECT_URL = "https://aerditee-hub.github.io/Experiments/";
+    // Paste the destination URL between the quotes below (e.g. "s://your-game-site.com/level2")
+    const SHUTDOWN_REDIRECT_URL = "https://aerditee-hub.github.io/CERN-Experiments/";
 
     function shutdownSystem() {
         document.body.innerHTML = `
             <div style="width: 100vw; height: 100vh; background: #000; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; font-family: 'Segoe UI Variable', 'Segoe UI', sans-serif;">
                 <div style="pointer-events: none; margin-bottom: 24px;">
-                    <svg width="48" height="48" viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg">
+                    <svg width="48" height="48" viewBox="0 0 88 88" xmlns="://www.w3.org/2000/svg">
                         <rect x="0" y="0" width="40" height="40" fill="#00adef"/><rect x="48" y="0" width="40" height="40" fill="#00adef"/>
                         <rect x="0" y="48" width="40" height="40" fill="#00adef"/><rect x="48" y="48" width="40" height="40" fill="#00adef"/>
                     </svg>
@@ -635,10 +635,10 @@
                         </div>
 
                         <div style="display:flex; gap:14px; margin-top:28px; flex-wrap:wrap; justify-content:center;">
-                            <div onclick="document.getElementById('browser-url').value='https://luna-4yrm.onrender.com/'; navigateBrowser();" style="background:rgba(40,40,40,0.85); backdrop-filter:blur(8px); padding:10px 18px; border-radius:14px; cursor:pointer; font-size:12.5px; font-weight:500; display:flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3); color:#f3f3f3; border:1px solid rgba(255,255,255,0.08); transition:transform 0.1s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">🌙 LUNA</div>
+                            <div onclick="document.getElementById('browser-url').value='s://luna-4yrm.onrender.com/'; navigateBrowser();" style="background:rgba(40,40,40,0.85); backdrop-filter:blur(8px); padding:10px 18px; border-radius:14px; cursor:pointer; font-size:12.5px; font-weight:500; display:flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3); color:#f3f3f3; border:1px solid rgba(255,255,255,0.08); transition:transform 0.1s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">🌙 LUNA</div>
                            
-                            <div onclick="document.getElementById('browser-url').value='https://aerditee-hub.github.io/Ta/'; navigateBrowser();" style="background:rgba(40,40,40,0.85); backdrop-filter:blur(8px); padding:10px 18px; border-radius:14px; cursor:pointer; font-size:12.5px; font-weight:500; display:flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3); color:#f3f3f3; border:1px solid rgba(255,255,255,0.08); transition:transform 0.1s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">🎸 VINE</div>
-                            <div onclick="document.getElementById('browser-url').value='https://wikipedia.org'; navigateBrowser();" style="background:rgba(40,40,40,0.85); backdrop-filter:blur(8px); padding:10px 18px; border-radius:14px; cursor:pointer; font-size:12.5px; font-weight:500; display:flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3); color:#f3f3f3; border:1px solid rgba(255,255,255,0.08); transition:transform 0.1s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">📚 Wikipedia</div>
+                            <div onclick="document.getElementById('browser-url').value='s://aerditee-hub.github.io/Ta/'; navigateBrowser();" style="background:rgba(40,40,40,0.85); backdrop-filter:blur(8px); padding:10px 18px; border-radius:14px; cursor:pointer; font-size:12.5px; font-weight:500; display:flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3); color:#f3f3f3; border:1px solid rgba(255,255,255,0.08); transition:transform 0.1s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">🎸 VINE</div>
+                            <div onclick="document.getElementById('browser-url').value='s://wikipedia.org'; navigateBrowser();" style="background:rgba(40,40,40,0.85); backdrop-filter:blur(8px); padding:10px 18px; border-radius:14px; cursor:pointer; font-size:12.5px; font-weight:500; display:flex; align-items:center; gap:8px; box-shadow:0 4px 12px rgba(0,0,0,0.3); color:#f3f3f3; border:1px solid rgba(255,255,255,0.08); transition:transform 0.1s;" onmouseover="this.style.transform='scale(1.03)'" onmouseout="this.style.transform='scale(1)'">📚 Wikipedia</div>
                         </div>
                     </div>
 
